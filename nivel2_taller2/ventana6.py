@@ -1,0 +1,30 @@
+from ayudas import *
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#def ventana6():

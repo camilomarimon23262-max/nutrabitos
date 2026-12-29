@@ -1,0 +1,2 @@
+Jugador: camilo | Nivel: 2 | Puntaje: 300 | Salud: 85 | Estado: VICTORIA | Habitos: Óptima (Saludable) | Alimentacion saludable: 89% (8 saludables, 1 chatarra)
+Jugador: camilo | Nivel: 2 | Puntaje: 260 | Salud: 97 | Estado: VICTORIA | Habitos: Óptima (Saludable) | Alimentacion saludable: 88% (7 saludables, 1 chatarra)

@@ -1,0 +1,61 @@
+{
+    "activeFile": "C:/Users/USUARIO/OneDrive/Documents/proyecto python/taller2/tiled/tiled1/sin nombre.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "C:/Users/USUARIO/OneDrive/Documents/proyecto python/taller2/mapas/nutrabitos/ciudad.tmx": {
+            "scale": 1.4203125,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 399.9119911991199,
+                "y": 304.1584158415841
+            }
+        },
+        "C:/Users/USUARIO/OneDrive/Documents/proyecto python/taller2/mapas/nutrabitos/ciudad.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "C:/Users/USUARIO/OneDrive/Documents/proyecto python/taller2/tiled/tiled1/sin nombre.tmx": {
+            "scale": 0.5248914930555556,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1152.619175590193,
+                "y": 512.4868731136561
+            }
+        },
+        "exterior.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 3
+        },
+        "tiled1.tmx": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1476,
+                "y": 600
+            }
+        }
+    },
+    "last.imagePath": "C:/Users/USUARIO/OneDrive/Documents/proyecto python/taller2/mapas/nutrabitos",
+    "map.height": 32,
+    "map.lastUsedFormat": "tmx",
+    "map.width": 72,
+    "openFiles": [
+        "C:/Users/USUARIO/OneDrive/Documents/proyecto python/taller2/tiled/tiled1/sin nombre.tmx",
+        "C:/Users/USUARIO/OneDrive/Documents/proyecto python/taller2/mapas/nutrabitos/ciudad.tsx"
+    ],
+    "project": "mundo1.tiled-project",
+    "recentFiles": [
+        "C:/Users/USUARIO/OneDrive/Documents/proyecto python/taller2/mapas/nutrabitos/ciudad.tsx",
+        "C:/Users/USUARIO/OneDrive/Documents/proyecto python/taller2/tiled/tiled1/sin nombre.tmx",
+        "C:/Users/USUARIO/OneDrive/Documents/proyecto python/taller2/mapas/nutrabitos/ciudad.tmx",
+        "tiled1.tmx",
+        "exterior.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 32,
+        "width": 32
+    }
+}

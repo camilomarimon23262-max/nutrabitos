@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="50" height="38" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="39">
+ <imagelayer id="1" name="Escenario urbano">
+  <image source="../../imagenes/mapa_urbano_base.png" width="800" height="608"/>
+ </imagelayer>
+ <objectgroup id="2" name="Recompensas" offsetx="-13.3773" offsety="45.0605">
+  <object id="1" name="apple" type="SALUDABLE" x="164" y="163" width="26" height="28"/>
+  <object id="2" name="apple2" type="SALUDABLE" x="452" y="130" width="26" height="29"/>
+  <object id="3" name="apple3" type="SALUDABLE" x="674" y="258" width="30" height="31"/>
+  <object id="4" name="donut" type="CHATARRA" x="386" y="162" width="28" height="28"/>
+  <object id="5" name="donut2" type="CHATARRA" x="610" y="130" width="28" height="29"/>
+  <object id="6" name="burger" type="CHATARRA" x="224" y="290" width="32" height="30"/>
+  <object id="7" name="burger2" type="CHATARRA" x="672" y="385" width="34" height="33"/>
+  <object id="8" name="burger3" type="CHATARRA" x="448" y="416" width="32" height="33"/>
+  <object id="9" name="broccoli" type="SALUDABLE" x="287" y="320" width="38" height="34"/>
+  <object id="10" name="broccoli2" type="SALUDABLE" x="510" y="445" width="36" height="35"/>
+  <object id="28" name="water" type="AGUA" x="700" y="300" width="24" height="30"/>
+ </objectgroup>
+ <objectgroup id="3" name="Obstaculos">
+  <object id="11" x="256" y="128" width="30" height="30"/>
+  <object id="12" x="256" y="160" width="30" height="30"/>
+  <object id="13" x="480" y="128" width="30" height="30"/>
+  <object id="14" x="480" y="160" width="30" height="30"/>
+  <object id="15" x="352" y="256" width="30" height="30"/>
+  <object id="16" x="352" y="288" width="30" height="30"/>
+  <object id="17" x="352" y="320" width="30" height="30"/>
+  <object id="18" x="576" y="224" width="30" height="30"/>
+  <object id="19" x="576" y="256" width="30" height="30"/>
+  <object id="20" x="576" y="288" width="30" height="30"/>
+  <object id="21" x="576" y="320" width="30" height="30"/>
+  <object id="22" x="480" y="384" width="30" height="30"/>
+  <object id="23" x="480" y="416" width="30" height="30"/>
+  <object id="24" x="256" y="416" width="30" height="30"/>
+  <object id="25" x="256" y="448" width="30" height="30"/>
+ </objectgroup>
+ <objectgroup id="4" name="Meta">
+  <object id="26" name="Meta final" x="736" y="96" width="32" height="416"/>
+ </objectgroup>
+ <objectgroup id="5" name="Inicio">
+  <object id="27" name="Inicio jugador" x="66" y="290" width="1" height="1"/>
+ </objectgroup>
+ <objectgroup id="6" name="Semaforos">
+  <object id="30" x="168" y="64" width="16" height="28"/>
+  <object id="31" x="392" y="64" width="16" height="28"/>
+  <object id="32" x="616" y="64" width="16" height="28"/>
+  <object id="33" x="744" y="64" width="16" height="28"/>
+  <object id="34" x="168" y="512" width="16" height="28"/>
+  <object id="35" x="392" y="512" width="16" height="28"/>
+  <object id="36" x="616" y="512" width="16" height="28"/>
+  <object id="37" x="744" y="512" width="16" height="28"/>
+ </objectgroup>
+</map>

@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="32" tileheight="32" infinite="0" nextlayerid="8" nextobjectid="85">
+ <tileset firstgid="1" name="nutrabitos" tilewidth="32" tileheight="32" tilecount="16" columns="4">
+  <image source="tileset.png" width="128" height="128"/>
+ </tileset>
+ <tileset firstgid="17" source="../../taller2/tiled/mundo1/tileset.tsx"/>
+ <layer id="1" name="Suelo" width="30" height="20">
+  <data encoding="csv">
+13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,
+13,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,13,
+13,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,13,
+13,10,10,11,11,11,11,11,11,10,10,11,11,11,11,11,11,10,10,11,11,11,11,11,10,10,10,10,10,13,
+13,10,10,11,11,11,11,11,11,10,10,11,11,11,11,11,11,10,10,11,11,11,11,11,10,10,10,10,10,13,
+13,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,13,
+13,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,13,
+13,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,13,
+13,10,10,11,11,11,11,11,11,10,10,11,11,11,11,11,11,10,10,11,11,11,11,11,10,10,10,10,10,13,
+13,10,10,11,11,11,11,11,11,10,10,11,11,11,11,11,11,10,10,11,11,11,11,11,10,10,10,10,10,12,
+13,10,10,10,10,10,10,10,10,10,10,10,10,10,10,20,10,10,10,10,10,10,10,10,10,10,10,10,10,12,
+13,10,10,20,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,13,
+13,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,13,
+13,10,10,11,11,11,11,11,11,10,10,11,11,11,11,11,11,10,10,11,11,11,11,11,10,10,10,10,10,13,
+13,10,10,11,11,11,11,11,11,10,10,11,11,11,11,11,11,10,10,11,11,11,11,11,10,10,10,10,10,13,
+13,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,13,
+13,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,13,
+13,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,13,
+13,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,13,
+13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13
+</data>
+ </layer>
+ <layer id="2" name="Decoracion" width="30" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup color="#ff3333" id="3" name="Colisiones">
+  <object id="1" x="0" y="0" width="960" height="32"/>
+  <object id="2" x="0" y="32" width="32" height="32"/>
+  <object id="3" x="928" y="32" width="32" height="32"/>
+  <object id="4" x="0" y="64" width="32" height="32"/>
+  <object id="5" x="928" y="64" width="32" height="32"/>
+  <object id="6" x="0" y="96" width="32" height="32"/>
+  <object id="7" x="96" y="96" width="192" height="32"/>
+  <object id="8" x="352" y="96" width="192" height="32"/>
+  <object id="9" x="608" y="96" width="160" height="32"/>
+  <object id="10" x="928" y="96" width="32" height="32"/>
+  <object id="11" x="0" y="128" width="32" height="32"/>
+  <object id="12" x="96" y="128" width="192" height="32"/>
+  <object id="13" x="352" y="128" width="192" height="32"/>
+  <object id="14" x="608" y="128" width="160" height="32"/>
+  <object id="15" x="928" y="128" width="32" height="32"/>
+  <object id="16" x="0" y="160" width="32" height="32"/>
+  <object id="17" x="928" y="160" width="32" height="32"/>
+  <object id="18" x="0" y="192" width="32" height="32"/>
+  <object id="19" x="928" y="192" width="32" height="32"/>
+  <object id="20" x="0" y="224" width="32" height="32"/>
+  <object id="21" x="928" y="224" width="32" height="32"/>
+  <object id="22" x="0" y="256" width="32" height="32"/>
+  <object id="23" x="96" y="256" width="192" height="32"/>
+  <object id="24" x="352" y="256" width="192" height="32"/>
+  <object id="25" x="608" y="256" width="160" height="32"/>
+  <object id="26" x="928" y="256" width="32" height="32"/>
+  <object id="27" x="0" y="288" width="32" height="32"/>
+  <object id="28" x="96" y="288" width="192" height="32"/>
+  <object id="29" x="352" y="288" width="192" height="32"/>
+  <object id="30" x="608" y="288" width="160" height="32"/>
+  <object id="31" x="0" y="320" width="32" height="32"/>
+  <object id="32" x="0" y="352" width="32" height="32"/>
+  <object id="33" x="928" y="352" width="32" height="32"/>
+  <object id="34" x="0" y="384" width="32" height="32"/>
+  <object id="35" x="928" y="384" width="32" height="32"/>
+  <object id="36" x="0" y="416" width="32" height="32"/>
+  <object id="37" x="96" y="416" width="192" height="32"/>
+  <object id="38" x="352" y="416" width="192" height="32"/>
+  <object id="39" x="608" y="416" width="160" height="32"/>
+  <object id="40" x="928" y="416" width="32" height="32"/>
+  <object id="41" x="0" y="448" width="32" height="32"/>
+  <object id="42" x="96" y="448" width="192" height="32"/>
+  <object id="43" x="352" y="448" width="192" height="32"/>
+  <object id="44" x="608" y="448" width="160" height="32"/>
+  <object id="45" x="928" y="448" width="32" height="32"/>
+  <object id="46" x="0" y="480" width="32" height="32"/>
+  <object id="47" x="928" y="480" width="32" height="32"/>
+  <object id="48" x="0" y="512" width="32" height="32"/>
+  <object id="49" x="928" y="512" width="32" height="32"/>
+  <object id="50" x="0" y="544" width="32" height="32"/>
+  <object id="51" x="928" y="544" width="32" height="32"/>
+  <object id="52" x="0" y="576" width="32" height="32"/>
+  <object id="53" x="928" y="576" width="32" height="32"/>
+  <object id="54" x="0" y="608" width="960" height="32"/>
+ </objectgroup>
+ <objectgroup color="#2e7d32" id="4" name="Alimentos">
+  <object id="55" name="Manzanita" x="160" y="192" width="32" height="32">
+   <properties>
+    <property name="grupo" value="fruta"/>
+   </properties>
+  </object>
+  <object id="56" name="Banano" x="640" y="512" width="32" height="32">
+   <properties>
+    <property name="grupo" value="fruta"/>
+   </properties>
+  </object>
+  <object id="57" name="Manzanita" x="480" y="544" width="32" height="32">
+   <properties>
+    <property name="grupo" value="fruta"/>
+   </properties>
+  </object>
+  <object id="58" name="Brócoli" x="448" y="32" width="32" height="32">
+   <properties>
+    <property name="grupo" value="verdura"/>
+   </properties>
+  </object>
+  <object id="59" name="Zanahoria" x="192" y="352" width="32" height="32">
+   <properties>
+    <property name="grupo" value="verdura"/>
+   </properties>
+  </object>
+  <object id="60" name="Brócoli" x="384" y="224" width="32" height="32">
+   <properties>
+    <property name="grupo" value="verdura"/>
+   </properties>
+  </object>
+  <object id="61" name="Huevo" x="128" y="544" width="32" height="32">
+   <properties>
+    <property name="grupo" value="proteina"/>
+   </properties>
+  </object>
+  <object id="62" name="Pescado" x="672" y="192" width="32" height="32">
+   <properties>
+    <property name="grupo" value="proteina"/>
+   </properties>
+  </object>
+  <object id="63" name="Pan integral" x="704" y="64" width="32" height="32">
+   <properties>
+    <property name="grupo" value="cereal"/>
+   </properties>
+  </object>
+  <object id="64" name="Arroz" x="416" y="352" width="32" height="32">
+   <properties>
+    <property name="grupo" value="cereal"/>
+   </properties>
+  </object>
+  <object id="65" name="Gota de Agua" x="320" y="512" width="32" height="32">
+   <properties>
+    <property name="grupo" value="agua"/>
+   </properties>
+  </object>
+  <object id="66" name="Gota de Agua" x="64" y="32" width="32" height="32">
+   <properties>
+    <property name="grupo" value="agua"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#d32f2f" id="5" name="Enemigos">
+  <object id="67" name="Hamburguesón" x="576" y="352" width="32" height="32">
+   <properties>
+    <property name="radio" type="int" value="170"/>
+   </properties>
+  </object>
+  <object id="68" name="Pizza Loca" x="448" y="192" width="32" height="32"/>
+  <object id="69" name="Pizza Loca" x="192" y="512" width="32" height="32"/>
+  <object id="70" name="Gaseosín" x="256" y="64" width="32" height="32">
+   <properties>
+    <property name="rango" type="int" value="8"/>
+   </properties>
+  </object>
+  <object id="71" name="Papas Fritas" x="288" y="480" width="320" height="128"/>
+  <object id="72" name="Papas Fritas" x="32" y="160" width="320" height="96"/>
+  <object id="73" name="Mega-Combo" x="768" y="288" width="96" height="96">
+   <properties>
+    <property name="y_max" type="int" value="17"/>
+    <property name="y_min" type="int" value="2"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup color="#f57c00" id="6" name="Obstaculos">
+  <object id="74" name="Carrito" x="288" y="160" width="32" height="32">
+   <properties>
+    <property name="direccion" value="v"/>
+    <property name="rango" type="int" value="5"/>
+   </properties>
+  </object>
+  <object id="75" name="Carrito" x="96" y="352" width="32" height="32">
+   <properties>
+    <property name="direccion" value="h"/>
+    <property name="rango" type="int" value="6"/>
+   </properties>
+  </object>
+  <object id="76" name="Carrito" x="544" y="160" width="32" height="32">
+   <properties>
+    <property name="direccion" value="v"/>
+    <property name="rango" type="int" value="6"/>
+   </properties>
+  </object>
+  <object id="77" name="Piso mojado" x="768" y="160" width="64" height="64"/>
+  <object id="78" name="Piso mojado" x="32" y="480" width="64" height="64"/>
+  <object id="79" name="Piso mojado" x="288" y="320" width="64" height="64"/>
+  <object id="80" name="Caja sorpresa" x="672" y="384" width="32" height="32"/>
+  <object id="81" name="Caja sorpresa" x="480" y="64" width="32" height="32"/>
+  <object id="82" name="Caja sorpresa" x="800" y="544" width="32" height="32"/>
+ </objectgroup>
+ <objectgroup color="#1e88e5" id="7" name="Puntos">
+  <object id="83" name="Inicio" x="32" y="320" width="32" height="32"/>
+  <object id="84" name="Meta" x="864" y="288" width="64" height="64"/>
+ </objectgroup>
+</map>

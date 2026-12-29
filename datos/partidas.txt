@@ -1,0 +1,5 @@
+2026-11-23 12:53;camilo;1;182;100;VICTORIA;Hábitos excelentes
+2026-11-23 12:53;camilo;2;300;85;VICTORIA;Hábitos excelentes
+2026-11-23 19:36;camilo;1;10;0;DERROTA;Hábitos por mejorar
+2026-11-24 11:58;camilo;1;166;45;VICTORIA;Hábitos excelentes
+2026-11-24 11:58;camilo;2;260;97;VICTORIA;Hábitos excelentes

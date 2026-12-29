@@ -1,0 +1,2 @@
+camilo;Normal;5;7;Flechas;Sí
+andres;Normal;5;7;Flechas;Sí
